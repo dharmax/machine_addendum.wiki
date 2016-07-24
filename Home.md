@@ -8,7 +8,7 @@ sudo apt-get install apache2 mysql-server mongodb  php libapache2-mod-php php-mc
 apm install atom-typescript atom-beautify minimap linter-less less-autocompile ctrl-last-tab local-history git-time-machine pigments git-plus terminal-plus tree-view-open-files
 
 **npm packages**
-npm install -g tsc less node-debug n typings
+npm install -g typescript less node-debug n typings
 
 sudo n latest
 sudo npm update -g
